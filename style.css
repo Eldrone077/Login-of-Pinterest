@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 700px;
+    height: 800px; */
+    background-color: gray;
+}
+
+/* form{
+    width: 700px;
+    height: 800px;
+    background-color: gray;
+
+} */
+
+main{
+    width: 850px;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 40px;
+    border: 1px solid black;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    /* align-items: center;
+    justify-content: center; */
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    gap: 20px;
+    
+}
+
+
+.t{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+
+}
+
+.em p{
+    border: none;
+}
+
+
+.em{
+    position: absolute;
+    top: 177px;
+}
+input{
+    width: 350px;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border: 1px solid rgba(138, 136, 136, 0.692);
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.P{
+    font-size: 15px;
+    color: rgba(43, 43, 227, 0.806);
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+
+}
+
+button{
+    width: 350px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid rgba(138, 136, 136, 0.692);
+    background-color: rgb(236, 31, 72);
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.in{
+    width: 350px;
+    height: 40px;
+    border-radius: 24px;
+    background-color: #e60023;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    
+  
+}
+.sign{
+    background-color: white;
+    padding-bottom: 20px;
+    border-radius: 5px;
+
+}
+
+.method{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-left: 10px;
+}
+
+h5{
+    padding-left: 60px;
+    padding-bottom: px;
+}
+
+.a{
+    display: flex;
+    /* flex-direction: column; */
+    padding-left: 90px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    background-color: transparent;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 1px solid white;
+
+}
+.j{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 300px;
+    height: 500px;
+    background-color: rgba(223, 221, 221, 0.712);
+    padding: 20px;
+    border-radius: 30px;
+    position: absolute;
+    margin-left: 450px;
+    margin-top: 50px;
+}
+
+
+.b{
+    display: flex;
+    /* flex-direction: column; */
+    padding-left: 70px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.c{
+    display: flex;
+    padding-left: 40px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.d{
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+h4{
+    font-weight: 400;
+}
